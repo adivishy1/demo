@@ -8,7 +8,7 @@ pipeline:
     - stage:
         name: dfs
         identifier: dfs
-        description: ""
+        description: dfg
         type: Approval
         spec:
           execution:
